@@ -4,336 +4,244 @@ import { ChevronRight, Link } from 'lucide-react';
 import { Separator } from '@/components/ui/separator';
 import { url } from 'inspector';
 
-// Enhanced project content array with all projects
+// Enhanced project content array with Hemanth's projects
 const PROJECT_CONTENT = [
   {
-    title: 'Synto',
+    title: 'Sentimental Analysis for Apple Store Reviews',
     description:
-      'Synto is an AI-powered interface that transforms complex blockchain interactions into simple, natural language commands. Whether you want to send tokens, stake assets, swap coins, or even create NFTs or liquidity pools, just tell Synto what to do — no manual wallet interactions, no technical jargon. One of my biggest projects yet',
+      'Developed an end-to-end NLP pipeline using BERT for sentiment analysis of app reviews, achieving 92% accuracy in classifying positive/neutral/negative feedback. Engineered text preprocessing system handling 17,000+ reviews with interactive Tableau dashboard.',
     techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'Web3.js',
-      'shadcn-ui',
-      'TypeScript',
-      'Phantom Wallet',
-      'OpenAI API',
-      'Vercel AI SDK',
-      'Solana Agent kit',
-      'Neon',
-      'Prisma'
+      'Python',
+      'BERT',
+      'NLTK',
+      'SpaCy',
+      'Flask',
+      'Tableau',
+      'Machine Learning',
+      'NLP',
+      'CI/CD'
     ],
-    date: '2025',
-    links: [
-      {
-        name: 'website',
-        url: 'https://synto.fun',
-      },
-      {
-        name: 'Launch Video',
-        url: 'https://www.youtube.com/watch?v=4QUE2KgKDUw',
-      },
-      {
-        name: 'X',
-        url: 'https://x.com/chainSynto',
-      },
-      {
-        name: 'Technical Video',
-        url: 'https://www.youtube.com/watch?v=1CjBLKPUwtA&feature=youtu.be',
-      },
-      {
-        name: 'Pitch Deck',
-        url: 'https://drive.google.com/file/d/1B3m44mEgv81rJHfjNfTKi147yX4raQed/view?usp=sharing',
-      },
-      {
-        name: 'Usage tutorial',
-        url: 'https://www.youtube.com/watch?v=PRu1cfvT2bA',
-      }
-    ],
-    images: [
-      {
-        src: '/synto1.png',
-        alt: 'Synto landing page',
-      },
-      {
-        src: '/synto2.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto3.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto4.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto5.png',
-        alt: 'Synto chat interface',
-      },
-      {
-        src: '/synto6.png',
-        alt: 'Synto chat interface',
-      },
-    ],
-  },
-  {
-    title: 'Rrate',
-    description:
-      "Rrate is a fun website to allow user to compare his salary with the richest people in the world. Try it now it's online!",
-    techStack: ['Html', 'Css', 'Javascript'],
-    date: '2024',
-    links: [
-      {
-        name: 'website',
-        url: 'https://rrate.app',
-      },
-      {
-        name: 'github',
-        url: 'https://github.com/toukoum/Rrate',
-      },
-    ],
-    images: [
-      {
-        src: '/rrate1.png',
-        alt: 'Rrate landing page',
-      },
-      {
-        src: '/rrate2.png',
-        alt: 'Rrate comparison page',
-      },
-      {
-        src: '/rrate3.png',
-        alt: 'Rrate comparison page',
-      },
-    ],
-  },
-  {
-    title: 'Defai',
-    description:
-      "We Win ETHOXford hackathon by building DEFAI. DEFAI stands for Decentralized Finance Artificial Intelligence. It's an AI-powered chat interface that simplifies on-chain operations on the Avalanche blockchain by allowing users to interact using natural language. This makes complex DeFi operations accessible even for those with limited technical expertise.",
-    techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'shadcn-ui',
-      'Vercel AI SDK',
-      'TypeScript',
-    ],
-    date: '2025',
-    links: [
-      {
-        name: 'website',
-        url: 'https://dorahacks.io/buidl/22605',
-      },
-      {
-        name: 'github',
-        url: 'https://github.com/toukoum/DEFAI',
-      },
-      {
-        name: 'LinkedIn',
-        url: 'https://www.linkedin.com/feed/update/urn:li:activity:7299337190151483392/',
-      },
-      {
-        name: 'Youtube Video',
-        url: 'https://www.youtube.com/watch?v=N9O7los4-ng&t=34s&ab_channel=Toukoum',
-      }
-    ],
-    images: [
-      {
-        src: '/defai1.png',
-        alt: 'Landing Page of Defai',
-      },
-      {
-        src: '/defai2.png',
-        alt: 'Confirmation popup of Defai',
-      },
-      {
-        src: '/defai3.png',
-        alt: 'Chatbot of Defai',
-      },
-      {
-        src: '/defai4.jpeg',
-        alt: 'Winner team',
-      },
-    ],
-  },
-  {
-    title: 'Fitgear',
-    description:
-      'Won the Gotta Go Hack IA by building Fitgear, a virtual voice seller accessible by QR code to improve the ratio between customers and sellers. Created an AI pipeline with API calls and a RAG system for natural language interactions.',
-    techStack: ['Next.js', 'TailwindCSS', 'OpenAI API', 'Langchain'],
-    date: '2024',
-    links: [
-      {
-        name: 'Linkedin',
-        url: 'https://www.linkedin.com/posts/raphael-giraud-60939519a_hackathon-innovation-sporttech-activity-7210399263774674946-qSXq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAC6vwikBVSEkS7XWktWS7y6GR3GHwAlKslc',
-      },
-    ],
-    images: [
-      {
-        src: '/fitgear2.png',
-        alt: 'Fitgear chatbot',
-      },
-      {
-        src: '/fitgear1.png',
-        alt: 'Fitgear landing page',
-      },
-    ],
-  },
-  {
-    title: 'Datai',
-    description:
-      "DATAI is an AI-powered agent that lets non-technical users query a database using natural language without writing SQL. Built using Next.js, TailwindCSS, shadcn-ui, and Anthropic's Claude API, this project focuses on simplicity, speed, and user-friendly design.",
-    techStack: [
-      'Next.js',
-      'TailwindCSS',
-      'shadcn-ui',
-      'Claude API',
-      'TypeScript',
-    ],
-    date: '2024',
+    date: 'Nov 2024 - Present',
     links: [
       {
         name: 'GitHub',
-        url: 'https://github.com/toukoum/datai',
+        url: 'https://github.com/Hemanth1101/Sentimental-Analysis-for-Apple-Store-Reviews',
       },
       {
-        name: 'Youtube Video Demo',
-        url: 'https://youtu.be/iE0RXjdbQsw',
+        name: 'Live Demo',
+        url: 'https://github.com/Hemanth1101/Sentimental-Analysis-for-Apple-Store-Reviews',
       }
     ],
     images: [
       {
         src: '/datai1.png',
-        alt: 'Datai landing page',
+        alt: 'Sentiment Analysis Dashboard',
       },
       {
         src: '/datai2.png',
-        alt: 'Datai chatbot',
+        alt: 'BERT Model Training',
       },
       {
         src: '/datai3.png',
-        alt: 'Datai chatbot',
+        alt: 'Text Processing Pipeline',
       },
       {
         src: '/datai4.png',
-        alt: 'Datai chatbot',
-      }
+        alt: 'Results Visualization',
+      },
     ],
   },
   {
-    title: '3d Pong Game',
+    title: 'AWS Architecture for Gaming',
     description:
-      "Transcendance is the final project of my 42 cursus. It's a 3D pong game with multiplayer capabilities, user authentication, and real-time gameplay. We had to do everything from scratch, so it was pretty challenging and we learned a lot.",
-    techStack: ['Django', 'Python', 'JavaScript', 'Websockets', 'PostgreSQL', 'Docker', 'Nginx', 'Web3', 'Solidity'],
-    date: '2023',
+      'Architected a modern microservices gaming platform with secure identity management, RESTful APIs, and comprehensive monitoring. Implemented ETL pipeline using AWS Glue and achieved 60% performance improvement.',
+    techStack: [
+      'AWS',
+      'Python',
+      'Java',
+      'Node.js',
+      'MongoDB',
+      'AWS Glue',
+      'Lambda',
+      'API Gateway',
+      'DynamoDB'
+    ],
+    date: 'Aug 2024 - Nov 2024',
     links: [
       {
         name: 'GitHub',
-        url: 'https://github.com/toukoum/Transcendance',
+        url: 'https://github.com/Hemanth1101/AWS-for-Gaming',
       },
+      {
+        name: 'Architecture',
+        url: 'https://github.com/Hemanth1101/AWS-for-Gaming',
+      }
+    ],
+    images: [
+      {
+        src: '/defai1.png',
+        alt: 'Gaming Architecture',
+      },
+      {
+        src: '/defai2.png',
+        alt: 'Microservices Design',
+      },
+      {
+        src: '/defai3.png',
+        alt: 'AWS Services',
+      },
+      {
+        src: '/defai4.jpeg',
+        alt: 'Performance Metrics',
+      },
+    ],
+  },
+  {
+    title: 'AWS Architecture for Cinemark',
+    description:
+      'Designed scalable, secure, and AI-powered solution for Cinemark Movie Theatres enabling high availability, AI-powered recommendations, and smart theatre automation using AWS IoT and Rekognition.',
+    techStack: [
+      'AWS',
+      'SageMaker',
+      'Personalize AI',
+      'IoT',
+      'Rekognition',
+      'Route 53',
+      'CloudFront',
+      'Lambda',
+      'DynamoDB'
+    ],
+    date: 'Apr 2024 - Jul 2024',
+    links: [
+      {
+        name: 'GitHub',
+        url: 'https://github.com/Hemanth1101/AWS-architecture-for-Cinemark',
+      },
+      {
+        name: 'Architecture',
+        url: 'https://github.com/Hemanth1101/AWS-architecture-for-Cinemark',
+      }
     ],
     images: [
       {
         src: '/trans1.png',
-        alt: 'Transcendance landing page',
+        alt: 'Cinemark Architecture',
       },
       {
         src: '/trans2.png',
-        alt: 'Transcendance game',
+        alt: 'AI Recommendations',
       },
       {
         src: '/trans3.png',
-        alt: 'Transcendance game',
+        alt: 'Smart Automation',
       },
       {
         src: '/trans4.png',
-        alt: 'Transcendance game',
+        alt: 'Scalable Design',
       },
-      {
-        src: '/trans5.png',
-        alt: 'Transcendance game',
-      },
-      {
-        src: '/trans6.png',
-        alt: 'Transcendance game',
-      }
-
     ],
   },
   {
-    title: 'Minishell',
+    title: 'AI-powered Inventory Management System',
     description:
-      "Minishell is a project that aims to create a simple shell. It's a great introduction to process creation and management in C, offering fundamental Unix command-line functionality. This was a very challenging project, but I learned a lot from it.",
-    techStack: ['C', 'Unix', 'Bash'],
-    date: '2023',
+      'Designed AWS architecture for small businesses like restaurants and retail shops, providing scalable, secure, and cost-effective solutions for inventory management and business operations.',
+    techStack: [
+      'AWS',
+      'S3',
+      'DynamoDB',
+      'AWS Glue',
+      'Lambda',
+      'CloudFormation',
+      'Cost Optimization',
+      'Scalability'
+    ],
+    date: 'Jan 2024 - Mar 2024',
     links: [
       {
         name: 'GitHub',
-        url: 'https://github.com/toukoum/Michelle-42',
+        url: 'https://github.com/Hemanth1101/aws-architecture-for-small-business',
       },
+      {
+        name: 'Documentation',
+        url: 'https://github.com/Hemanth1101/aws-architecture-for-small-business',
+      }
+    ],
+    images: [
+      {
+        src: '/fitgear1.png',
+        alt: 'Inventory System',
+      },
+      {
+        src: '/fitgear2.png',
+        alt: 'Business Operations',
+      },
+    ],
+  },
+  {
+    title: 'Diabetes Diagnosis Prediction',
+    description:
+      'Developed a predictive model for diabetes diagnosis using NIDDK dataset with 95% prediction accuracy. Implemented KNN Imputation and Random Forest Classifier for medical data analysis.',
+    techStack: [
+      'Python',
+      'Machine Learning',
+      'Random Forest',
+      'KNN Imputation',
+      'Statistical Analysis',
+      'Medical Data',
+      'Healthcare AI'
+    ],
+    date: 'Sep 2023 - Dec 2023',
+    links: [
+      {
+        name: 'GitHub',
+        url: 'https://github.com/Hemanth1101',
+      },
+      {
+        name: 'Research Paper',
+        url: 'https://github.com/Hemanth1101',
+      }
     ],
     images: [
       {
         src: '/minishell1.png',
-        alt: 'Minishell landing page',
-      }
-    ],
-  },
-  {
-    title: 'YouBot',
-    description:
-      'YouBot is a Python Bot that Scrapes Videos from Pexels, adds a random song from a Songs Folder, then auto-uploads the videos to your YouTube Channel for continuous content generation.',
-    techStack: ['Python', 'YouTube API', 'Pexels API'],
-    date: '2022',
-    links: [
-      {
-        name: "YouTube Video",
-        url: "https://youtu.be/vp1v5mBG7rA "
-      },
-      {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/YouBot',
-      }
-    ],
-    images: [
-      {
-        src: '/youbot1.jpg',
-        alt: 'Youbot landing page',
-      },
-      {
-        src: '/youbot2.png',
-        alt: 'Youbot chatbot',
+        alt: 'Diabetes Prediction Model',
       },
     ],
   },
   {
-    title: 'Old Portfolio',
+    title: 'HR Analytics Dashboard',
     description:
-      'My previous traditional portfolio built with vanilla HTML, CSS and JS with GSAP animations for a smooth and interactive user experience.',
-    techStack: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
-    date: '2022',
+      'Enhanced HR operations by cleaning data and improving data quality for 1,470 employees. Conducted correlation analysis to optimize HR strategies, resulting in 15% improvement in management strategies.',
+    techStack: [
+      'Python',
+      'Power BI',
+      'Microsoft Excel',
+      'Statistical Analysis',
+      'Data Visualization',
+      'HR Analytics'
+    ],
+    date: 'Sep 2023 - Jan 2024',
     links: [
       {
-        name: 'Website',
-        url: 'https://toukoum.github.io/oldPortfolio/',
+        name: 'GitHub',
+        url: 'https://github.com/Hemanth1101',
       },
       {
-        name: 'GitHub',
-        url: 'https://github.com/toukoum/portfolio',
-      },
+        name: 'Dashboard',
+        url: 'https://github.com/Hemanth1101',
+      }
     ],
     images: [
       {
         src: '/oldport1.png',
-        alt: 'Old Portfolio landing page',
+        alt: 'HR Analytics Dashboard',
       },
       {
         src: '/oldport2.png',
-        alt: 'Old Portfolio projects',
-      }
+        alt: 'Employee Insights',
+      },
     ],
-  },
+  }
 ];
 
 // Define interface for project prop
@@ -440,57 +348,39 @@ const ProjectContent = ({ project }: { project: ProjectProps }) => {
 // Main data export with updated content
 export const data = [
   {
-    category: 'Startup Project',
-    title: 'Synto',
-    src: '/syntopreview.png',
-    content: <ProjectContent project={{ title: 'Synto' }} />,
+    category: 'Data Science',
+    title: 'Sentimental Analysis for Apple Store Reviews',
+    src: '/datai1.png',
+    content: <ProjectContent project={{ title: 'Sentimental Analysis for Apple Store Reviews' }} />,
   },
   {
-    category: 'Fun Tool',
-    title: 'Rrate',
-    src: '/ratepreview.png',
-    content: <ProjectContent project={{ title: 'Rrate' }} />,
+    category: 'Cloud Computing',
+    title: 'AWS Architecture for Gaming',
+    src: '/defai1.png',
+    content: <ProjectContent project={{ title: 'AWS Architecture for Gaming' }} />,
   },
   {
-    category: 'Hackathon Winner',
-    title: 'Defai',
-    src: '/defaipreview.png',
-    content: <ProjectContent project={{ title: 'Defai' }} />,
+    category: 'Cloud Computing',
+    title: 'AWS Architecture for Cinemark',
+    src: '/trans1.png',
+    content: <ProjectContent project={{ title: 'AWS Architecture for Cinemark' }} />,
   },
   {
-    category: 'Hackathon Winner',
-    title: 'Fitgear',
-    src: '/fitgearpreview.png',
-    content: <ProjectContent project={{ title: 'Fitgear' }} />,
+    category: 'Cloud Computing',
+    title: 'AI-powered Inventory Management System',
+    src: '/fitgear1.png',
+    content: <ProjectContent project={{ title: 'AI-powered Inventory Management System' }} />,
   },
   {
-    category: 'Business Intelligence',
-    title: 'Datai',
-    src: '/dataipreview.png',
-    content: <ProjectContent project={{ title: 'Datai' }} />,
+    category: 'Machine Learning',
+    title: 'Diabetes Diagnosis Prediction',
+    src: '/minishell1.png',
+    content: <ProjectContent project={{ title: 'Diabetes Diagnosis Prediction' }} />,
   },
   {
-    category: '42 Project',
-    title: '3d Pong Game',
-    src: '/transcendancepreview.png',
-    content: <ProjectContent project={{ title: '3d Pong Game' }} />,
-  },
-  {
-    category: '42 Project',
-    title: 'Minishell',
-    src: '/minishellpreview.png',
-    content: <ProjectContent project={{ title: 'Minishell' }} />,
-  },
-  {
-    category: 'Automation',
-    title: 'YouBot',
-    src: '/youbotpreview.png',
-    content: <ProjectContent project={{ title: 'YouBot' }} />,
-  },
-  {
-    category: 'Web Development',
-    title: 'Old Portfolio',
-    src: '/oldportfoliopreview.png',
-    content: <ProjectContent project={{ title: 'Old Portfolio' }} />,
+    category: 'Data Science',
+    title: 'HR Analytics Dashboard',
+    src: '/oldport1.png',
+    content: <ProjectContent project={{ title: 'HR Analytics Dashboard' }} />,
   },
 ];

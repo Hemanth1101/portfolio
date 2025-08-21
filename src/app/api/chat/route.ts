@@ -1,18 +1,9 @@
-import { openai } from '@ai-sdk/openai';
+import { google } from '@ai-sdk/google';
 import { streamText } from 'ai';
 import { SYSTEM_PROMPT } from './prompt';
-import { getContact } from './tools/getContact';
-import { getCrazy } from './tools/getCrazy';
-import { getInternship } from './tools/getIntership';
-import { getPresentation } from './tools/getPresentation';
-import { getProjects } from './tools/getProjects';
-import { getResume } from './tools/getResume';
-import { getSkills } from './tools/getSkills';
-import { getSports } from './tools/getSport';
 
 export const maxDuration = 30;
 
-// ❌ Pas besoin de l'export ici, Next.js n'aime pas ça
 function errorHandler(error: unknown) {
   if (error == null) {
     return 'Unknown error';
@@ -33,28 +24,12 @@ export async function POST(req: Request) {
 
     messages.unshift(SYSTEM_PROMPT);
 
-    const tools = {
-      getProjects,
-      getPresentation,
-      getResume,
-      getContact,
-      getSkills,
-      getSports,
-      getCrazy,
-      getInternship,
-    };
-
-    const result = streamText({
-      model: openai('gpt-4o-mini'),
+    const result = await streamText({
+      model: google('gemini-1.5-flash'),
       messages,
-      toolCallStreaming: true,
-      tools,
-      maxSteps: 2,
     });
 
-    return result.toDataStreamResponse({
-      getErrorMessage: errorHandler,
-    });
+    return result.toTextStreamResponse();
   } catch (err) {
     console.error('Global error:', err);
     const errorMessage = errorHandler(err);

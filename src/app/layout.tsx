@@ -13,40 +13,40 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Toukoum Portfolio",
-  description: "Interactive portfolio with an AI-powered Memoji that answers questions about me, my skills, and my experience",
+  title: "Hemanth Reddy - AI Portfolio",
+  description: "Interactive portfolio with an AI-powered Memoji that answers questions about Hemanth Reddy, his skills, and his experience in AI, Machine Learning, and Cloud Computing",
   keywords: [
-    "Toukoum", 
+    "Hemanth Reddy", 
     "Portfolio", 
-    "Developer", 
-    "AI", 
-    "Interactive", 
-    "Memoji", 
-    "Web Development",
-    "Full Stack",
+    "Data Scientist", 
+    "AI Engineer", 
+    "Machine Learning", 
+    "Cloud Computing",
+    "AWS",
+    "GCP",
     "Next.js",
     "React"
   ],
   authors: [
     {
-      name: "Toukoum",
-      url: "https://toukoum.fr",
+      name: "Hemanth Reddy",
+      url: "https://github.com/Hemanth1101",
     },
   ],
-  creator: "Toukoum",
+  creator: "Hemanth Reddy",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://toukoum.fr",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    siteName: "Toukoum Portfolio",
+    url: "https://github.com/Hemanth1101/portfolio",
+    title: "Hemanth Reddy - AI Portfolio",
+    description: "Interactive portfolio with an AI-powered Memoji that answers questions about Hemanth Reddy",
+    siteName: "Hemanth Reddy Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    creator: "@toukoum",
+    title: "Hemanth Reddy - AI Portfolio",
+    description: "Interactive portfolio with an AI-powered Memoji that answers questions about Hemanth Reddy",
+    creator: "@Hemanth1101",
   },
   icons: {
     icon: [
@@ -76,6 +76,7 @@ export default function RootLayout({
           "min-h-screen bg-background font-sans antialiased",
           inter.variable,
         )}
+        suppressHydrationWarning
       >
         <ThemeProvider
           attribute="class"

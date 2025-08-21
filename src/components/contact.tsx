@@ -7,9 +7,9 @@ import { ChevronRight } from 'lucide-react';
 export function Contact() {
   // Contact information
   const contactInfo = {
-    name: 'Raphael Giraud',
-    email: 'raphaelgiraud12@gmail.com',
-    handle: '@Raphael.Giraud',
+    name: 'Hemanth Reddy',
+    email: 'hemanthreddy1101@gmail.com',
+    handle: '@Hemanth1101',
     socials: [
       {
         name: 'LinkedIn',

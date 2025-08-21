@@ -99,9 +99,17 @@ function GithubButton({
 
   // Fetch stars from GitHub API
   useEffect(() => {
-    fetch('/api/github-stars')
-      .then((res) => res.json())
-      .then((data) => setTargetStars(data.stars));
+    // Temporarily disabled - repository may not exist yet
+    // fetch('/api/github-stars')
+    //   .then((res) => res.json())
+    //   .then((data) => setTargetStars(data.stars))
+    //   .catch((error) => {
+    //     console.log('GitHub API error:', error);
+    //     setTargetStars(0);
+    //   });
+    
+    // Set a default value
+    setTargetStars(0);
   }, []);
 
   const startAnimation = useCallback(() => {
