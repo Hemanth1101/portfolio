@@ -188,7 +188,7 @@ This project is open source and available under the [MIT License](LICENSE).
 - Built with [Next.js](https://nextjs.org/)
 - Styled with [Tailwind CSS](https://tailwindcss.com/)
 - Animated with [Framer Motion](https://www.framer.com/motion/)
-- AI powered by [GeminiAI](https://geminiai.com/)
+- AI powered by [GeminiAI](https://gemini.google.com/app/)
 
 ## 📞 Contact
 
