@@ -44,9 +44,9 @@ Welcome to my interactive AI-powered portfolio! This is a modern, responsive por
    cp .env.example .env.local
    ```
    
-   Add your OpenAI API key:
+   Add your Gemini API key:
    ```env
-   OPENAI_API_KEY=your_api_key_here
+   Gemini_API_KEY=your_api_key_here
    ```
 
 4. **Run the development server**
@@ -70,7 +70,7 @@ Create a `.env.local` file in the root directory:
 OPENAI_API_KEY=your_openai_api_key_here
 
 # Optional: Customize the portfolio
-NEXT_PUBLIC_PORTFOLIO_TITLE="AI & Data Science Portfolio"
+NEXT_PUBLIC_PORTFOLIO_TITLE="AI Portfolio"
 NEXT_PUBLIC_PORTFOLIO_NAME="Hemanth Reddy"
 ```
 
@@ -188,13 +188,13 @@ This project is open source and available under the [MIT License](LICENSE).
 - Built with [Next.js](https://nextjs.org/)
 - Styled with [Tailwind CSS](https://tailwindcss.com/)
 - Animated with [Framer Motion](https://www.framer.com/motion/)
-- AI powered by [OpenAI](https://openai.com/)
+- AI powered by [GeminiAI](https://geminiai.com/)
 
 ## 📞 Contact
 
 - **LinkedIn**: [Hemanth Reddy](https://www.linkedin.com/in/hemanth-reddy-1101/)
 - **GitHub**: [Hemanth1101](https://github.com/Hemanth1101)
-- **Portfolio**: [AI & Data Science Portfolio](https://github.com/Hemanth1101/portfolio)
+- **Portfolio**: [AI Portfolio](https://github.com/Hemanth1101/portfolio)
 
 ---
 
